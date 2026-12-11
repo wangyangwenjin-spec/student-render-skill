@@ -63,7 +63,7 @@
 - 参考格式与规范：Agent Skills Specification（https://agentskills.io/specification ）、OpenAI Build skills（https://learn.chatgpt.com/docs/build-skills ）；目录结构与测试口径依据课程任务书。
 - 未使用任何第三方 Skill 源码；`references/locked-anchors.md` 为本项目自建。
 
-## 提交信息（待填）
+## 提交信息
 
-- Repository URL：<待填>
-- 最终 Commit ID：<待填>
+- Repository URL：https://github.com/wangyangwenjin-spec/student-render-skill
+- 最终 Commit ID：见本仓库 Latest commit（本行所在提交即为提交版本）
